@@ -1,5 +1,3 @@
-# Factions Wiki
-
 Welcome to the Factions wiki! This is the central reference for everything about the sim — how to run it, how it works, and what every faction does.
 
 ---
