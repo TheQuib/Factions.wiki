@@ -1,5 +1,3 @@
-# Setup & Installation
-
 Factions is designed to run on Linux. Docker is the recommended method for ease of use and portability. A local run option is also available.
 
 ---
