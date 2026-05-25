@@ -1,5 +1,3 @@
-# Game Mechanics
-
 This page covers the core systems that drive Factions: how battles work, how territory is tracked, how units grow, and what random events can occur.
 
 ---
