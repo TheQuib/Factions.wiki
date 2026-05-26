@@ -1,5 +1,3 @@
-# Factions
-
 This page is the index of all factions in Factions. Each faction has a distinct identity, playstyle, unit roster, and set of buildings.
 
 Click a faction name to jump to its section, or scroll through the full list below.
