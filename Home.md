@@ -5,14 +5,14 @@ Welcome to the Factions wiki! This is the central reference for everything about
 ## Navigation
 
 ### Setup
-- [Setup & Installation](https://example.com) — Get Factions running with Docker or locally
+- [Setup & Installation](https://github.com/TheQuib/Factions/wiki/Setup-&-Installation) — Get Factions running with Docker or locally
 
 ### Gameplay
-- [Game Mechanics](https://example.com) — Battles, regions, hero units, weather events
-- [Factions](https://example.com) — Index of all factions and their units/buildings
+- [Game Mechanics](https://github.com/TheQuib/Factions/wiki/Game-Mechanics) — Battles, regions, hero units, weather events
+- [Factions](https://github.com/TheQuib/Factions/wiki/Factions) — Index of all factions and their units/buildings
 
 ### Development
-- [Planned Features](https://example.com) — Upcoming factions, mechanics, and known fixes
+- See the repo's [Issues Page](https://github.com/TheQuib/Factions/issues) for upcoming features
 
 ---
 
